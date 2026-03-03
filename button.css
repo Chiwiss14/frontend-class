@@ -1,0 +1,15 @@
+.primary-button {
+  /* Box Model & Sizing */
+  padding: 10px 20px;       /* Space inside the button */
+  border: none;             /* Remove the default border */
+  border-radius: 5px;       /* Rounded corners */
+
+  /* Color & Text */
+  background-color: #3498db; /* A nice blue background */
+  color: white;             /* White text */
+  font-size: 16px;          /* Readable text size */
+  font-weight: bold;        /* Bold text for emphasis */
+
+  /* Interaction Hint */
+  cursor: pointer;          /* Shows a hand cursor on hover */
+}

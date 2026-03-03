@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 80%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            background: #fff;
+        }
+
+        th,
+        td {
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+
+        .present {
+            background-color: #d4edda;
+            color: #155724;
+            font-weight: bold;
+        }
+
+        .absent {
+            background-color: #f8d7da;
+            color: #721c24;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Class Attendance Record</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Student Name</th>2
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Confidence Nsirim</td>
+                <td class="present">Present</td>
+            </tr>
+
+            <tr>
+                <td>002</td>
+                <td>Jane Doe</td>
+                <td class="absent">Absent</td>
+            </tr>
+
+            <tr>
+                <td>003</td>
+                <td>John Smith</td>
+                <td class="present">Present</td>
+            </tr>
+
+            <tr>
+                <td>004</td>
+                <td>Mary Johnson</td>
+                <td class="absent">Absent</td>
+            </tr>
+
+            <tr>
+                <td>005</td>
+                <td>Samuel Ojo</td>
+                <td class="present">Present</td>
+            </tr>
+            
+        </tbody>
+    </table>
+
+</body>
+
+</html>

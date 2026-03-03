@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorful Sections with Boxes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        section {
+            padding: 60px 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin-bottom: 40px;
+        }
+        
+        .boxes-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1200px;
+        }
+        
+        .box {
+            width: 200px;
+            height: 200px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .box:hover {
+            transform: translateY(-10px);
+        }
+        
+        /* Section 1 styles */
+        #section1 {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        
+        #section1 .box {
+            background-color: #3498db;
+        }
+        
+        /* Section 2 styles */
+        #section2 {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        }
+        
+        #section2 .box {
+            background-color: #e74c3c;
+        }
+        
+        /* Section 3 styles */
+        #section3 {
+            background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+        }
+        
+        #section3 .box {
+            background-color: #2ecc71;
+        }
+        
+        /* Section 4 styles */
+        #section4 {
+            background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%);
+        }
+        
+        #section4 .box {
+            background-color: #9b59b6;
+        }
+    </style>
+</head>
+<body>
+    <section id="section1">
+        <h1>Cool Blue Section</h1>
+        <p>This section features a gradient background with blue color boxes. Hover over the boxes to see them move!</p>
+        <div class="boxes-container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+            <div class="box">Box 4</div>
+        </div>
+    </section>
+    
+    <section id="section2">
+        <h1>Warm Orange Section</h1>
+        <p>This section has a warm gradient background with red color boxes. Each box has a subtle shadow effect.</p>
+        <div class="boxes-container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+            <div class="box">Box 4</div>
+        </div>
+    </section>
+    
+    <section id="section3">
+        <h1>Fresh Green Section</h1>
+        <p>This section features a fresh gradient background with green color boxes. The boxes have rounded corners.</p>
+        <div class="boxes-container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+            <div class="box">Box 4</div>
+        </div>
+    </section>
+    
+    <section id="section4">
+        <h1>Vibrant Purple Section</h1>
+        <p>This section has a vibrant gradient background with purple color boxes. Try hovering over them!</p>
+        <div class="boxes-container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+            <div class="box">Box 4</div>
+        </div>
+    </section>
+</body>
+</html>
